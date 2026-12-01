@@ -16,7 +16,7 @@ public class MainActivity extends AppCompatActivity {
         Button btnHello = findViewById(R.id.btnHello);
 
         btnHello.setOnClickListener(v -> {
-            tvGreeting.setText("Selamat datang ke UTMSPACE!");
+            tvGreeting.setText("MUHAMAD ADIB DARWISY BIN MUHAMAD AZHAR A25DW0537");
             Toast.makeText(this, "Button tapped!",
                     Toast.LENGTH_SHORT).show();
         });
